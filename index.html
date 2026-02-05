@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind + SCSS</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/tailwind.css" />
+  </head>
+  <body class="bg-one text-text font-sans">
+    <section class="bg-one py-16">
+      <div class="max-w-[1110px] mx-auto px-5">
+        <header class="py-10">
+          <ul class="flex flex-wrap gap-12 gap-y-4">
+            <li>
+              <a class="uppercase tracking-[2px] text-two" href="#">home</a>
+            </li>
+            <li>
+              <a
+                class="uppercase tracking-[2px] text-title hover:text-two transition"
+                href="#about"
+                >about</a
+              >
+            </li>
+            <li>
+              <a
+                class="uppercase tracking-[2px] text-title hover:text-two transition"
+                href="#works"
+                >works</a
+              >
+            </li>
+            <li>
+              <a
+                class="uppercase tracking-[2px] text-title hover:text-two transition"
+                href="#process"
+                >process</a
+              >
+            </li>
+            <li>
+              <a
+                class="uppercase tracking-[2px] text-title hover:text-two transition"
+                href="#contacts"
+                >contacts</a
+              >
+            </li>
+          </ul>
+        </header>
+
+        <h1 class="text-[48px] font-medium text-title mb-10 fade-in">
+          Design and Layout
+        </h1>
+
+        <p class="max-w-[540px] mb-10">
+          Lorem Ipsum is a placeholder text commonly used in printing and web
+          design. Lorem Ipsum has been the standard dummy text for Latin scripts
+          since the 16th century.
+        </p>
+
+        <button
+          class="bg-two text-white uppercase font-medium px-10 py-4 tracking-[1.6px] btn-scale"
+        >
+          write to me
+        </button>
+      </div>
+    </section>
+
+    <section id="about" class="bg-three">
+      <div class="max-w-[540px] mx-auto px-5 py-24 text-center">
+        <h2 class="text-3xl font-medium text-title mb-10">About Me</h2>
+        <p>
+          Lorem Ipsum is a placeholder text commonly used in printing and web
+          design. Lorem Ipsum has been the standard dummy text for Latin scripts
+          since the 16th century.
+        </p>
+      </div>
+    </section>
+
+    <section id="works" class="bg-two py-24">
+      <div class="max-w-[1110px] mx-auto px-5">
+        <ul class="flex flex-wrap justify-between gap-10">
+          <li class="flex items-center gap-5 card-hover">
+            <img
+              src="./svg/project.svg"
+              alt="project icon"
+              class="w-[50px] h-[50px] hover-scale"
+            />
+
+            <div class="flex flex-col">
+              <span class="text-white text-[21px] font-medium">40+</span>
+              <span class="text-white">projects</span>
+            </div>
+          </li>
+
+          <li class="flex items-center gap-5 card-hover">
+            <img
+              src="./svg/project.svg"
+              alt="project icon"
+              class="w-[50px] h-[50px] hover-scale"
+            />
+
+            <div class="flex flex-col">
+              <span class="text-white text-[21px] font-medium">40+</span>
+              <span class="text-white">projects</span>
+            </div>
+          </li>
+          <li class="flex items-center gap-5 card-hover">
+            <img
+              src="./svg/project.svg"
+              alt="project icon"
+              class="w-[50px] h-[50px] hover-scale"
+            />
+
+            <div class="flex flex-col">
+              <span class="text-white text-[21px] font-medium">40+</span>
+              <span class="text-white">projects</span>
+            </div>
+          </li>
+
+          <li class="flex items-center gap-5 card-hover">
+            <img
+              src="./svg/project.svg"
+              alt="project icon"
+              class="w-[50px] h-[50px] hover-scale"
+            />
+
+            <div class="flex flex-col">
+              <span class="text-white text-[21px] font-medium">40+</span>
+              <span class="text-white">projects</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="process" class="bg-one">
+      <div class="max-w-[1110px] mx-auto px-5">
+        <div class="max-w-[540px] mx-auto text-center py-24 pb-14">
+          <h2 class="text-3xl font-medium text-title mb-10">How I Work</h2>
+          <p>
+            Lorem Ipsum is a placeholder text commonly used in printing and web
+            design.
+          </p>
+        </div>
+<div class="relative mb-24">
+  <img
+    src="./images/Rectangle5.jpg"
+    alt="Video preview"
+    class="w-full aspect-[16/9] object-cover rounded"
+  />
+
+  <button
+    class="absolute left-1/2 top-1/2
+           -translate-x-1/2 -translate-y-1/2
+           w-[100px] h-[100px]
+           rounded-full bg-two/70
+           flex items-center justify-center
+           play-hover"
+    aria-label="Play"
+  >
+    <img
+      src="./images/playcircle.svg"
+      alt="Play"
+      class="w-[400px] h-[400px]"
+    />
+  </button>
+</div>
+        <!-- <div class="relative mb-24">
+          <div class="w-full aspect-[16/9] bg-black/10 rounded"></div>
+
+          <button
+            class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[100px] h-[100px] rounded-full bg-two/70 text-white play-hover"
+            aria-label="Play"
+          >
+            ▶
+          </button>
+        </div>
+      </div> -->
+    </section>
+
+    <footer id="contacts" class="bg-two">
+      <div class="max-w-[1110px] mx-auto px-5 py-12">
+        <p class="text-white text-[21px] mb-5">Ostap Ivanenko</p>
+        <p class="text-white">© 2018. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+@use "animations";
+@use "mixins";
+@use "variables";
+
+.hover-scale {
+  @include mixins.hover-scale;
+}

@@ -1,0 +1,12 @@
+@mixin hover-scale($scale: 1.15) {
+  transition: transform 0.5s;
+
+  &:hover {
+    transform: scale($scale);
+  }
+}
+
+@mixin button-base {
+  border: none;
+  cursor: pointer;
+}

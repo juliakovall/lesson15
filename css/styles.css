@@ -1,0 +1,22 @@
+.fade-in {
+  animation: fade 0.8s ease-out both;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hover-scale {
+  transition: transform 0.5s;
+}
+.hover-scale:hover {
+  transform: scale(1.15);
+}
+
+/*# sourceMappingURL=styles.css.map */
